@@ -6,7 +6,7 @@
             thunderbird
             resources
             localsend
-            obsidian
+            # obsidian # Literally a broken package
             # krita
 
             # Chat

@@ -10,7 +10,6 @@
         gvfs.enable = true;
         udisks2.enable = true;
         upower.enable = true;
-        power-profiles-daemon.enable = true;
         accounts-daemon.enable = true;
         iio-niri.enable = true;
 
@@ -38,8 +37,9 @@
     programs = {
         niri.enable = true;
 
-        dms-shell.enable = true;
+        dux-shell = {
+            enable = true;
+            systemd.enable = false;
+        };
     };
-
-    programs.dms-shell.systemd.enable = false;
 }

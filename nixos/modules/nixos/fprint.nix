@@ -12,11 +12,11 @@ in
 {
     environment.systemPackages = [
         goodixPkgs.default
-            goodixPkgs.fprintd
+        goodixPkgs.fprintd
 
-            pkgs.usbutils
-            pkgs.openssl
-            pkgs.opencv
+        pkgs.usbutils
+        pkgs.openssl
+        pkgs.opencv
     ];
 
     services.fprintd = {

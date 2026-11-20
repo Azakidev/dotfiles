@@ -43,11 +43,6 @@
 
         consoleLogLevel = 3;
 
-        initrd = {
-            verbose = false;                # Less stage1 messages
-            systemd.enable = true;          # Use systemd initrd
-        };
-
         loader.timeout = 1;
     };
 }
