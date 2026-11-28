@@ -1,0 +1,20 @@
+/**
+ * @name Matugen
+ * @description A theme template using matugen for discord sunbird
+ * @author FatDawlf
+ */
+
+:root {
+    --bg-primary: {{ colors.background.default.hex }};
+    --bg-secondary: {{ colors.surface_variant.default.hex | to_color | lighten: -20 }};
+    --bg-tertiary: {{ colors.surface_variant.default.hex | to_color | lighten: -25 }};
+
+    --bg-elevated: {{ colors.surface_variant.default.hex | to_color | lighten: -15 }};
+
+    --accent-color: {{ colors.primary.default.hex | to_color | saturate: -70.0, "hsl" | lighten: -20 }};
+
+    --text-normal: {{ colors.on_background.default.hex }};
+    --text-muted: {{ colors.on_surface.default.rgba | to_color | set_alpha: 0.6 }};
+
+    --ui-border-color: {{ colors.outline_variant.default.hex }};
+}
