@@ -29,6 +29,7 @@ in {
     console.keyMap = "es";
 
     hardware.enableAllFirmware = true;
+    powerManagement.cpuFreqGovernor = "performance";
 
     networking.hostName = "zazalapbottom"; # Define your hostname.
     system.stateVersion = "25.05";

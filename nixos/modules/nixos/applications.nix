@@ -21,6 +21,7 @@
             gcolor3
 
             kdePackages.ark
+            appimage-run
         ];
     };
 }
