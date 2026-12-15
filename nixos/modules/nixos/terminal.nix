@@ -32,6 +32,7 @@
             zip
             xxd
             inotify-tools
+            viu
         ];
     };
 

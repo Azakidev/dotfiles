@@ -17,6 +17,7 @@ let
         qt
         syncthing
         ssh
+        sunbird
         zen
     ];
 

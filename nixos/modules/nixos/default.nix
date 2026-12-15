@@ -14,5 +14,6 @@
     qt = import ./qt.nix;
     ssh = import ./ssh.nix;
     syncthing = import ./syncthing.nix;
+    sunbird = import ./sunbird.nix;
     zen = import ./zen.nix;
 }

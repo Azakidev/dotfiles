@@ -23,9 +23,17 @@ vim.filetype.add {
     },
 }
 
-vim.lsp.config("emmet-ls", {
+vim.lsp.config("emmet_ls", {
     capabilities = capabilities,
-    filetypes = { "html", "njk", "html.jinja", "jinja", "markdown", "javascript", "javascriptreact" }
+    filetypes = {
+        "html",
+        "njk",
+        "html.jinja",
+        "jinja",
+        "markdown",
+        "javascript",
+        "javascriptreact"
+    }
 })
 
 vim.lsp.config("rust_analyzer", {

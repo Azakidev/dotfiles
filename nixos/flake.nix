@@ -18,6 +18,11 @@
             url = "github:prankstr/vibepanel";
             inputs.nixpkgs.follows = "nixpkgs";
         };
+
+        phoenix = {
+            url = "git+https://github.com/ardishko/sunbird-nix";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
     };
 
     outputs = {

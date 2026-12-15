@@ -109,10 +109,31 @@
         "type": "github"
       }
     },
+    "phoenix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797193865,
+        "narHash": "sha256-q0iKEHIPa2kGlnBUOaQAoAS2gKc1ve0XJnOK1ShzFaE=",
+        "ref": "refs/heads/master",
+        "rev": "91c931de38d81bc08ab4bc37c1f78651f10eafd4",
+        "revCount": 18,
+        "type": "git",
+        "url": "https://github.com/ardishko/sunbird-nix"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://github.com/ardishko/sunbird-nix"
+      }
+    },
     "root": {
       "inputs": {
         "lupa": "lupa",
         "nixpkgs": "nixpkgs",
+        "phoenix": "phoenix",
         "vibepanel": "vibepanel",
         "zen-browser": "zen-browser"
       }
