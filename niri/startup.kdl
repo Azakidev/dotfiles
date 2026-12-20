@@ -4,7 +4,7 @@ spawn-at-startup "wl-clip-persist" "--clipboard" "regular"
 
 // Chats
 // spawn-sh-at-startup "flatpak run dev.vencord.Vesktop --enable-blink-features=MiddleClickAutoscroll"
-spawn-sh-at-startup "appimage-run /home/zazag/.local/share/sunbird/sunbird || discord-phoenix"
+spawn-at-startup "sunbird"
 
 // Utils
 spawn-sh-at-startup "ddcutil -d 1 setvcp 10 100"
