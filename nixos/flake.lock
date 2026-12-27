@@ -59,11 +59,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794715309,
-        "narHash": "sha256-awkBBs5ctFKgEYjpNGpi3t/VqF589n5EWfdinRb2gNI=",
+        "lastModified": 1797319809,
+        "narHash": "sha256-T/W6s4fheYYbXMl5tEBDze285vLfC+EenwV7xyW8bRU=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "a1293da7dd8e497e08d26173f97e2976b36a31ea",
+        "rev": "e2161c597c8ffcb518c28dd47bbd16db28a7cc9c",
         "type": "github"
       },
       "original": {
@@ -80,11 +80,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795866644,
-        "narHash": "sha256-JZCyxRt/KLTzK9WtwSUM/JAadPsu1FzD2IuKwZY2bCU=",
+        "lastModified": 1796331770,
+        "narHash": "sha256-gdffLhBTLbSMhhyOLUlim5aXL1Od6oqMMKJqZFMHBDM=",
         "owner": "azakidev",
         "repo": "lupa",
-        "rev": "c3290fdddff6a459089744d800b203d9a44f4239",
+        "rev": "a25a4cd67500bdc8f785295cabbd63e16fa4e520",
         "type": "github"
       },
       "original": {
@@ -95,11 +95,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795546490,
-        "narHash": "sha256-fD1nLSQM8tFob51/thCOr49JIAIjoqybAY27/+hwZQI=",
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "58d0d3e9d527ca7263be6a45d1f86eacdc700dab",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "type": "github"
       },
       "original": {
@@ -116,11 +116,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797193865,
-        "narHash": "sha256-q0iKEHIPa2kGlnBUOaQAoAS2gKc1ve0XJnOK1ShzFaE=",
+        "lastModified": 1798241172,
+        "narHash": "sha256-ZfAlABN1SxS/emtXw781nMmomyTubag813vQdskFWhA=",
         "ref": "refs/heads/master",
-        "rev": "91c931de38d81bc08ab4bc37c1f78651f10eafd4",
-        "revCount": 18,
+        "rev": "2ea2449e126ac40c45a72bca48dbdd3de229d98f",
+        "revCount": 19,
         "type": "git",
         "url": "https://github.com/ardishko/sunbird-nix"
       },
@@ -199,11 +199,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795779683,
-        "narHash": "sha256-EuERJ4QKYdZxKAgxOTBvGZFUGuhS5znf3d1kotDRz5Q=",
+        "lastModified": 1798020297,
+        "narHash": "sha256-yJqOuPIcJLuA1BlnioEHxIy3ynfmU9bpQAnugSTjGww=",
         "owner": "prankstr",
         "repo": "vibepanel",
-        "rev": "6768c6ff7765f7c4b9d4ff0495eeee2f19441f28",
+        "rev": "f860253d45ad1afef1952554b775dc252a9bb4cb",
         "type": "github"
       },
       "original": {
@@ -220,11 +220,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795828330,
-        "narHash": "sha256-MmyZZi9QR+5lxOsTdveDNNaf6OaIid0KbKyk3uB43eg=",
+        "lastModified": 1798261095,
+        "narHash": "sha256-ODE9PQIaE2KmUnwSHdSBvgU0Ow+b4/1gejTG3JyFlqM=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "13e1ec4db3211a48e86665318d6e7732431d6093",
+        "rev": "72a8b125a9551521244c01efec3221317a69d547",
         "type": "github"
       },
       "original": {

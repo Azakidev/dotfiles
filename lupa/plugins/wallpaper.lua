@@ -37,7 +37,7 @@ window {
 local function write_gtklock(name)
     local loc = string.gsub(GTKLOCK_TEMPLATE, "wp", wp_location .."blur/" .. name)
 
-    local f = io.open(os.getenv("HOME") .. "/Projects/dotfiles/gtklock/style.css", "w")
+    local f = io.open(os.getenv("HOME") .. "/.config/gtklock/style.css", "w")
 
     if f ~= nil then
         f:write(loc)

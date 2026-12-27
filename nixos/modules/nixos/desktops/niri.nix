@@ -32,13 +32,15 @@
         inputs.lupa.packages.${pkgs.stdenv.hostPlatform.system}.default
         inputs.vibepanel.packages.${pkgs.stdenv.hostPlatform.system}.default
         awww
+        swayidle
     ];
 
     programs = {
         niri.enable = true;
+        gtklock.enable = true;
 
         dux-shell = {
-            enable = true;
+            enable = false;
             systemd.enable = false;
         };
     };

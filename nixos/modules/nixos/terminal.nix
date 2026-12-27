@@ -33,6 +33,7 @@
             xxd
             inotify-tools
             viu
+            matugen
         ];
     };
 
