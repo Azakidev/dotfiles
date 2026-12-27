@@ -101,6 +101,7 @@ binds {
 
     // Powers off the monitors
     Mod+Shift+P                                         { power-off-monitors; }
+    Mod+L hotkey-overlay-title="Lock the screen"        { spawn-sh "gtklock -d; niri msg action power-off-monitors"; }
 
     // Media keys and audio control
     XF86AudioPrev repeat=false hotkey-overlay-title="Media: Previous Track" { spawn "vibepanel" "media" "previous"; }
