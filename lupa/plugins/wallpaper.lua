@@ -1,6 +1,7 @@
 -- Wallpaper picker using awww
 -- With matugen trigger!
 -- And sound!
+-- And sets the background in gtklock!
 
 local wp_location = os.getenv("HOME") .. "/Projects/dotfiles/wallpaper/"
 
@@ -23,6 +24,27 @@ NAME = "Wallpaper"
 -- Flags
 SUPPORTS_SIDEBAR = true
 SORT_RESULTS = true
+
+GTKLOCK_TEMPLATE = [[
+window {
+   background-image: url("wp");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+}
+]];
+
+local function write_gtklock(name)
+    local loc = string.gsub(GTKLOCK_TEMPLATE, "wp", wp_location .."blur/" .. name)
+
+    local f = io.open(os.getenv("HOME") .. "/Projects/dotfiles/gtklock/style.css", "w")
+
+    if f ~= nil then
+        f:write(loc)
+
+        f:close()
+    end
+end
 
 local function swap(name)
     local normal = "awww" .. "\n"
@@ -54,6 +76,8 @@ local function swap(name)
     local confirm = "canberra-gtk-play" .. "\n"
         .. "-i" .. "\n"
         .. "desktop-login"
+
+    write_gtklock(name)
 
     lupa.spawn(normal)
     lupa.spawn(overview)

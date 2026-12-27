@@ -14,3 +14,5 @@ spawn-at-startup "vibepanel"
 spawn-at-startup "awww-daemon"
 spawn-at-startup "awww-daemon" "-n" "overview"
 spawn-at-startup "~/Projects/dotfiles/scripts/laptop_power"
+
+spawn-at-startup "swayidle" "-w" "timeout" "601" "niri msg action power-off-monitors" "timeout" "600" "gtklock -d" "before-sleep" "gtklock -d"

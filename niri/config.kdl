@@ -2,7 +2,7 @@ include "includes.kdl"
 
 environment {
     ELECTRON_OZONE_PLATFORM_HINT "auto"
-    PROTON_ENABLE_WAYLAND "1"
+    // PROTON_ENABLE_WAYLAND "1"
     // QT theming
     QT_QPA_PLATFORMTHEME "qt6ct"
     QT_STYLE_OVERRIDE "kvantum"
@@ -54,10 +54,6 @@ gestures {
 
 hotkey-overlay {
     skip-at-startup
-}
-
-config-notification {
-    disable-failed
 }
 
 screenshot-path null
